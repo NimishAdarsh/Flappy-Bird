@@ -1,0 +1,4 @@
+com.flappybird.game.test.app-androidTest-0 C:\Users\adars\OneDrive\Desktop\b4e0f157\FlappyBirdGameV2\app\build\generated\res\resValues\androidTest\debug
+com.flappybird.game.test.app-mergeDebugAndroidTestResources-1 C:\Users\adars\OneDrive\Desktop\b4e0f157\FlappyBirdGameV2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.flappybird.game.test.app-mergeDebugAndroidTestResources-2 C:\Users\adars\OneDrive\Desktop\b4e0f157\FlappyBirdGameV2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.flappybird.game.test.app-merged_res-3 C:\Users\adars\OneDrive\Desktop\b4e0f157\FlappyBirdGameV2\app\build\intermediates\merged_res\debugAndroidTest
